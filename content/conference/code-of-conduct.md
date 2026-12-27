@@ -1,5 +1,7 @@
 ---
 title: Code of Conduct
+aliases:
+ - /code-of-conduct
 ---
 
 We are dedicated to providing an enjoyable event experience for everyone. As a Community, we value and respect all people, regardless of gender identity, sexual orientation, race, ability, shape, size or preferred mode of transportation. We will not tolerate vilification, abuse or harassment in any form.

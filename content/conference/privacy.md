@@ -1,3 +1,8 @@
+---
+aliases:
+ - /privacy
+---
+
 ## Datenschutzerklärung Open Transport Community Conference
 
 [Click here for English version](#privacy-policy-open-transport-community-conference)
