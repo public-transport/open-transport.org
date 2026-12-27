@@ -1,3 +1,8 @@
+/* scales the whole page up on large screens */
+html {
+  font-size: clamp(100%, 0.5rem + 0.55vw, 150%);
+}
+
 body {
   color-scheme: light dark;
   margin: 0;
