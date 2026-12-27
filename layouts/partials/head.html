@@ -1,6 +1,6 @@
 <title>
   {{ .Title }}
-  {{- if not .IsHome }}
+  {{- if .IsPage }}
     —
     {{ .Site.Title -}}
   {{- end }}

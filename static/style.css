@@ -1,0 +1,85 @@
+body {
+  color-scheme: light dark;
+  margin: 0;
+  background: #f7faf8;
+  color: #0f1a11;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* same background as the banner */
+header {
+  background: #d7f4dc;
+}
+
+h1 {
+  margin: 0;
+}
+
+img {
+  display: block;
+  width: min(100%, 40rem);
+  margin: 0 auto;
+}
+
+/* lines up with the lettering in the banner */
+main,
+footer {
+  width: min(84%, 33.6rem);
+  margin: 0 auto;
+}
+
+p {
+  margin: 0;
+  padding-top: 1.5rem;
+}
+
+ul {
+  margin: 2rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  margin-bottom: 1.5rem;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+h2 {
+  margin: 0;
+  color: #0c704d;
+  font-size: 1.5rem;
+}
+
+h2 a {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+footer {
+  padding-bottom: 2rem;
+  font-size: 0.875rem;
+}
+
+footer a {
+  margin-right: 1.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  body,
+  header {
+    background: #0f1a11;
+    color: white;
+  }
+
+  h2 {
+    color: #06ef6e;
+  }
+}

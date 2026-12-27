@@ -1,12 +1,14 @@
 ---
 title: Frequently Asked Questions
+aliases:
+ - /faq
 ---
 
 ## Questions related to the conference
 
 While we cannot answer all possible questions, we will try to cover the most important once here already.
 
-For more specific questions, [contact us](/#you-have-questions-or-want-to-contribute) via Matrix.
+For more specific questions, [contact us](/conference/#you-have-questions-or-want-to-contribute) via Matrix.
 
 ### Tickets
 
@@ -29,7 +31,7 @@ For more specific questions, [contact us](/#you-have-questions-or-want-to-contri
 * **Which days should I attend at?**  
   If you only have limited time or budget, you should attend the conference days.  
   But if you are interested in getting things done, for example getting involved in the OpenTripPlanner or Transitous community and working on some projects, also consider the hack days. Notice that these will be less organized.  
-  For more details see [What to expect at the conference?](/#what-to-expect-at-the-conference) and [What to expect at the hackdays?](/#what-to-expect-at-the-hackdays).
+  For more details see [What to expect at the conference?](/conference/#what-to-expect-at-the-conference) and [What to expect at the hackdays?](/conference/#what-to-expect-at-the-hackdays).
 * **Do I need a ticket?**  
   Yes. We need to organize and therefore need to know the number of participants in advance.
 

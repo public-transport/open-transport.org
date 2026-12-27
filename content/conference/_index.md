@@ -105,7 +105,7 @@ schedule:
        time: "17:30"
 ---
 
-After the [last year's Open Transport Community Conference](/2025) was a great success, the conference goes into round #2.
+After the [last year's Open Transport Community Conference](/conference/2025) was a great success, the conference goes into round #2.
 
 **Save the date**:
   - **6/7th of October - hack days**
@@ -174,7 +174,7 @@ We'll have a number of rooms available, for between 10 and 30 people each.
 <!-- Warning: Updating the title requires updating the link at faq.md -->
 
 Get in touch via [#open-transport:matrix.org](https://matrix.to/#/#open-transport:matrix.org).
-We also provide answers for some [FAQ](/faq).
+We also provide answers for some [FAQ](/conference/faq).
 
 <small>Not familiar with Matrix? You can also follow us on [Mastodon](https://en.osm.town/@opentransport) or send us an email:<br/>
   <a href="mailto:info@open-transport.org">info@open-transport.org</a></small>

@@ -1,3 +1,8 @@
+---
+aliases:
+ - /terms
+---
+
 ## Allgemeine Geschäftsbedingungen Open Transport Community Conference
 
 [Click here for English version](#general-terms-and-conditions-open-transport-community-conference)

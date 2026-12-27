@@ -1,5 +1,7 @@
 ---
 title: Call for Participation
+aliases:
+ - /cfp
 ---
 
 The Open Transport Community Conference is an [Unconference](https://en.wikipedia.org/wiki/Unconference). That is, the final session schedule will only be put together at the event itself. In order to prepare and allow people to see possible topics, we are nevertheless already collecting suggestions for sessions.
