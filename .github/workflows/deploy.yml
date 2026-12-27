@@ -59,7 +59,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ['self-hosted', 'open-transport']
-    if: github.ref == 'refs/heads/master'
+    if: github.repository == 'public-transport/open-transport.org' && github.ref == 'refs/heads/master'
     steps:
       - name: Download math result for job 2
         uses: actions/download-artifact@v4
